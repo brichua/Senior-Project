@@ -18,8 +18,9 @@ MonoBehaviour:
   enemyCardBack: {fileID: 11400000, guid: 9e592ee3b2c080f44ab43eeda5b509e1, type: 2}
   legacyPlayerClasses: []
   legacyEnemyClasses: []
+  sameClassEnemyTint: {r: 0.55, g: 0.62, b: 0.7, a: 1}
   background: {fileID: 6694337038897011162, guid: 08d3f4ccdaa65ca4ab9c42722a3eaa7b, type: 3}
-  topBar: {fileID: 6694337038897011162, guid: 08d3f4ccdaa65ca4ab9c42722a3eaa7b, type: 3}
+  topBar: {fileID: 839080059671641830, guid: 7aef28f7233bceb4199b2b46ced316fd, type: 3}
   pause: {fileID: -6643546833652701967, guid: 0ddfc38fe67f8724a9f98ff2026bbf66, type: 3}
   tiedPopup: {fileID: -2701375301171583563, guid: a1356f9a4f848814facc7e6a4c9a738a, type: 3}
   gameIcon: {fileID: 0}
